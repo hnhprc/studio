@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#c7e7e4"/>
+  <defs>
+    <pattern id="dots" width="3" height="3" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#6d6870"/>
+    </pattern>
+  </defs>
+  <text x="5" y="51" fill="url(#dots)" font-family="Snell Roundhand, Apple Chancery, cursive" font-size="52" font-weight="bold">H</text>
+</svg>
